@@ -1,5 +1,7 @@
 DATE,Min Temp,Max Temp,Total Precipitation,Water Sampler,Avg Soil Moisture,Description,Tower
-2026-12-04,50,52,0,NA,0.5,Sunny,fluxtower2
+2026-12-06,51,53,0,NA,0.52,Sunny,fluxtower2
+2026-12-05,51,58,0,NA,0.52,Sunny,fluxtower2
+2026-12-04,-0,54,0,NA,0.5,Sunny,fluxtower2
 2026-12-03,53,59,0,NA,0.49,Sunny,fluxtower2
 2026-12-02,53,53,0,NA,0.03,Sunny,fluxtower2
 2026-11-13,37,41,0,NA,-0.01,Sunny,fluxtower2
